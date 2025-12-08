@@ -19,7 +19,7 @@ namespace NET_LAB_6_BITS_241_Zaritskaya
 
         public override string ToString()
         {
-            return $"{FirstName} {LastName}, {Age} лет, Email: {Email}";
+            return $"Фамилия: {FirstName}, Имя: {LastName}, Возраст: {Age} лет, Почта: {Email}";
         }
 
         public int CompareTo(Person other)
